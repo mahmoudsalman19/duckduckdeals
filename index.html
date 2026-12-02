@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duck Duck Deals · Home finds in Markham, Ontario</title>
+<meta name="description" content="Duck Duck Deals sells new, open-box and gently used furniture and home goods at prices well under retail, with local pickup in Markham, Ontario.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23e62c80'/%3E%3Cellipse cx='30' cy='42' rx='20' ry='13' fill='%23ffd23f'/%3E%3Ccircle cx='42' cy='25' r='12' fill='%23ffd23f'/%3E%3Cpath d='M52 24q8 1 8 5q-5 3-9 0z' fill='%23ff8a3d'/%3E%3Ccircle cx='46' cy='22' r='2.2' fill='%232b1621'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e62c80;--deep:#c2185b;--blush:#ffe3ee;--bg:#fff7fa;--ink:#2b1621;--mute:#7d5c6b;--duck:#ffd23f;--grad:linear-gradient(135deg,#ff7ab6,#e62c80 55%,#c2185b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:17px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+.ar{display:block;font:500 14px/1.6 "Noto Sans Arabic",Nunito,sans-serif;color:var(--mute)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:21px;color:var(--ink);text-decoration:none}
+.brand svg{width:46px;height:46px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 10px 24px rgba(216,27,106,.25)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding:40px 0 70px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.03;margin:0 0 14px;font-weight:900;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{font-size:20px;color:var(--mute);margin:0 0 24px;max-width:34em}
+.pill{display:inline-block;background:var(--blush);color:var(--deep);font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:16px}
+.art{position:relative;aspect-ratio:1;border-radius:40px;background:radial-gradient(circle at 50% 30%,#fff,#ffd3e5);display:grid;place-items:center;overflow:hidden;box-shadow:0 30px 60px rgba(216,27,106,.15)}
+.art svg{width:78%}
+.band{background:var(--grad);color:#fff;padding:60px 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 8px;font-weight:900}
+.band .ar{color:#ffe3ee}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:#fff;color:var(--ink);border-radius:24px;padding:22px}
+.card b{display:block;font-size:19px;margin:10px 0 4px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.ico{width:48px;height:48px;border-radius:16px;background:var(--blush);display:grid;place-items:center}
+.ico svg{width:26px;height:26px;fill:none;stroke:var(--pink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:28px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{background:#fff;border-radius:24px;padding:24px;border:1px solid #f5d5e2;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--duck);font-weight:900;margin-bottom:10px}
+.steps b{display:block;font-size:19px}
+.steps p{margin:4px 0 0;color:var(--mute)}
+section.pad{padding:70px 0}
+.apps{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.app{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #f5d5e2;border-radius:18px;padding:12px 18px;font-weight:800}
+.app i{width:12px;height:12px;border-radius:50%;background:var(--pink)}
+footer{border-top:1px solid #f5d5e2;padding:28px 0 40px;color:var(--mute);font-size:15px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.art{max-width:420px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}nav .cta{display:none}}
+@media(prefers-reduced-motion:no-preference){.art svg{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="duck">
+  <ellipse cx="58" cy="102" rx="40" ry="6" fill="rgba(60,0,30,.18)"/>
+  <path d="M26 70 L8 52 Q20 56 34 62 Z" fill="#ffbf1f"/>
+  <ellipse cx="58" cy="76" rx="38" ry="25" fill="#ffd23f"/>
+  <ellipse cx="50" cy="64" rx="22" ry="7" fill="#fff" opacity=".35"/>
+  <ellipse cx="52" cy="78" rx="18" ry="11" fill="#ffbf1f" transform="rotate(-14 52 78)"/>
+  <circle cx="84" cy="42" r="23" fill="#ffd23f"/>
+  <path d="M103 41 Q118 42 119 49 Q110 55 101 50 Z" fill="#ff8a3d"/>
+  <circle cx="91" cy="36" r="4" fill="#2b1621"/><circle cx="92.4" cy="34.6" r="1.4" fill="#fff"/>
+  <ellipse cx="90" cy="50" rx="6" ry="3.4" fill="#ff7fab" opacity=".75"/>
+  <path d="M76 20 L63 12 L64 28 Z M76 20 L89 12 L88 28 Z" fill="#ff4f9a"/><circle cx="76" cy="20" r="4" fill="#e0287a"/>
+</g>
+<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7ab6"/><stop offset=".6" stop-color="#e62c80"/><stop offset="1" stop-color="#c2185b"/></linearGradient>
+</defs></svg>
+
+<header class="wrap">
+  <nav>
+    <a class="brand" href="#"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="17" fill="url(#lg)"/><g transform="translate(6 9) scale(.43)"><use href="#duck"/></g></svg><span>Duck Duck Deals<small class="ar" lang="ar" dir="rtl">صفقات بطّتي</small></span></a>
+    <a class="cta" href="#buy">How to buy</a>
+  </nav>
+  <div class="hero">
+    <div>
+      <span class="pill">Markham, Ontario · local pickup</span>
+      <h1>Home finds at <em>way under retail</em>.</h1>
+      <p class="lead">Duck Duck Deals sells new, open-box and gently used furniture and home goods, picked up from local auctions and passed on to you for less.<span class="ar" lang="ar" dir="rtl">أثاث وأغراض منزلية جديدة ومفتوحة العلبة ومستعملة بحالة ممتازة، بأسعار أقل بكثير من المحلات.</span></p>
+      <a class="cta" href="#buy">See where to find us</a>
+    </div>
+    <div class="art"><svg viewBox="0 0 122 110" role="img" aria-label="Duck Duck Deals mascot"><use href="#duck"/></svg></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What you'll find</h2><span class="ar" lang="ar" dir="rtl">وش بتلاقون عندنا</span>
+    <div class="grid">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 18V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9M4 14h16M6 18v2M18 18v2"/></svg></div><b>Furniture</b><p>Dressers, chairs, shelves, hall trees and more.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div><b>Home &amp; decor</b><p>Wall art, storage and pieces that make a room.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9c-1.4-3.2.6-7 4.2-7 2 0 3.4 1 4.8 2.8C13.4 6 14.8 5 16.8 5c3.6 0 5.6 3.8 4.2 7-2 4.5-9 9-9 9z"/></svg></div><b>Pets &amp; kids</b><p>Cat towers, litter box furniture and family finds.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l5-9h4l3 9M11 8h-3"/></svg></div><b>Fun extras</b><p>Scooters, gadgets and whatever the auctions bring.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="buy">
+  <div class="wrap">
+    <h2>How to buy</h2><span class="ar" lang="ar" dir="rtl">كيف تشترون</span>
+    <ol class="steps">
+      <li><b>Find a listing</b><p>Our pieces are listed on Karrot and Facebook Marketplace.</p></li>
+      <li><b>Send a message</b><p>Ask about the item and agree on a price and a pickup time.</p></li>
+      <li><b>Pick it up</b><p>Local pickup in Markham. Bring help for the big pieces.</p></li>
+    </ol>
+    <div class="apps"><span class="app"><i></i>Karrot</span><span class="app"><i style="background:#1877f2"></i>Facebook Marketplace</span></div>
+  </div>
+</section>
+
+<footer class="wrap">© 2026 Duck Duck Deals · Markham, Ontario<span class="ar" lang="ar" dir="rtl">صفقات بطّتي · ماركهام، أونتاريو</span></footer>
+</body>
+</html>
